@@ -1,2 +1,5 @@
-config.bat
 node_modules
+
+# Local environment files; keep sanitized examples trackable
+!.env.example
+config.bat
